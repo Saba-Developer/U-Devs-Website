@@ -1,0 +1,31 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    padding-top: 70px;
+    font-family: Arial, sans-serif;
+}
+
+.hero-section {
+    background: linear-gradient(to right, #0DCAF0, #0071F2);
+    color: white;
+    padding: 100px 0;
+}
+
+.service-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.team-card {
+    transition: background-color 0.3s ease;
+}
+
+.team-card:hover {
+    background-color: #f1f1f1;
+}
